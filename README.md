@@ -31,14 +31,30 @@ Current beta builds are not yet code-signed with commercial Apple/Microsoft cert
 
 ---
 
-## Trial & Offline Licensing
+## Free Trial & Beta Tester Keys
 
 - **14-Day Full-Featured Free Trial:** Starts automatically on first launch with zero registration or internet connection required.
-- **Free Extended Beta Keys:** Beta testers who submit rig feedback can receive a free extended license key (`DYNGEQ-...`).
-  1. Click the **TRIAL** badge in the top header bar to open the **License & Trial Activation** window.
-  2. Click **Copy ID** to copy your **Device ID** (`XXXX-XXXX-XXXX`) and send it with your feedback.
-  3. Paste the `DYNGEQ-...` license key you receive back into the modal and click **Activate**.
 - **100% Offline & Live-Gig Safe:** License verification uses offline Ed25519 cryptography — no internet connection is ever required at venues, and an expiring trial will never interrupt or disconnect an active live mixer session mid-show.
+- **Free Extended Beta Keys:** Beta testers who submit rig feedback receive a free extended license key (`DYNGEQ-...`) locked to their machine's `Device ID` (`XXXX-XXXX-XXXX`).
+
+### How to Submit Feedback & Request a Beta Key
+
+1. Open the app, click the **TRIAL** badge in the top header bar, and click **Copy ID** to copy your **Device ID** (`XXXX-XXXX-XXXX`).
+2. Send your feedback + `Device ID` via any of the channels below:
+   - **GitHub Issues (Recommended):** Open a quick issue at [github.com/kobikru/x32-dynamic-geq-releases/issues/new](https://github.com/kobikru/x32-dynamic-geq-releases/issues/new)
+   - **Email:** Send directly to [kobikru@gmail.com](mailto:kobikru@gmail.com)
+   - **Direct Message (DM):** Reply or DM on the Facebook group, Reddit thread, or WhatsApp group where you found the post
+3. Paste the `DYNGEQ-...` key you receive back into the License window and click **Activate**.
+
+#### Quick Feedback Template
+```text
+Console model & firmware: (e.g., X32 Rack FW 4.09, M32R, XR18 FW 1.18)
+OS: (macOS / Windows)
+Connection: (Wired Ethernet / Wi-Fi)
+Use case: (FOH, wedges, vocals, etc.)
+Device ID: XXXX-XXXX-XXXX
+Feedback / notes:
+```
 
 ---
 
