@@ -1,3 +1,4 @@
+![X32/X18 Dyn GEQ](assets/banner.jpeg)
 # X32 / X18 Dyn GEQ — Beta Releases
 
 Standalone cross-platform desktop application that turns a **Behringer X32 / M32** or **X-Air (X18 / XR18 / MR18)** **Dual Graphic EQ** FX slot into a real-time 31-band **Dynamic Graphic EQ** driven by the console's built-in RTA stream.
