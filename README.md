@@ -36,7 +36,7 @@ Current beta builds are not yet code-signed with commercial Apple/Microsoft cert
 
 - **14-Day Full-Featured Free Trial:** Starts automatically on first launch with zero registration or internet connection required.
 - **100% Offline & Live-Gig Safe:** License verification uses offline Ed25519 cryptography — no internet connection is ever required at venues, and an expiring trial will never interrupt or disconnect an active live mixer session mid-show.
-- **Free Extended Beta Keys:** Beta testers who submit rig feedback receive a free extended license key (`DYNGEQ-...`) locked to their machine's `Device ID` (`XXXX-XXXX-XXXX`).
+- **Free Extended Beta Keys (Capped Quota):** Extended license keys (`DYNGEQ-...`, locked to your machine's `Device ID` `XXXX-XXXX-XXXX` for the beta period) are granted to the first **12 international testers** and **8 testers in Israel** who connect the app to a console and submit rig feedback.
 
 ### How to Submit Feedback & Request a Beta Key
 
